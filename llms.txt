@@ -1,0 +1,24 @@
+# Masok – Meta Ads, Google Ads & Conversion Tracking
+> Freelance digital marketer with 5+ years of experience. Meta Ads setup, optimization and management, Meta Pixel, Conversions API, event parameters, Event Match Quality, Google Ads, Google Ads conversion tracking, GA4, Google Tag Manager and service website tracking. Clients: eCommerce brands and service businesses, mainly in the USA.
+
+## Pages
+- [Home](https://YOURUSERNAME.github.io/)
+- [Services](https://YOURUSERNAME.github.io/services.html)
+- [Meta Ads campaign setup and management](https://YOURUSERNAME.github.io/services/meta-ads-management.html): Campaign setup, optimization and ongoing management for Facebook and Instagram ads.
+- [Meta Pixel and event setup](https://YOURUSERNAME.github.io/services/meta-pixel-events.html): Standard and custom events with correct event parameters, tested in Events Manager.
+- [Meta Conversions API (CAPI) setup](https://YOURUSERNAME.github.io/services/meta-conversions-api.html): Server-side events with deduplication, sent alongside your Pixel.
+- [Event Match Quality improvement (aim: 9/10)](https://YOURUSERNAME.github.io/services/event-match-quality.html): Raise your Event Match Quality score by sending the right customer data.
+- [Google Ads management](https://YOURUSERNAME.github.io/services/google-ads-management.html): Search, Shopping and Performance Max campaigns built on correct conversion data.
+- [Google Ads conversion tracking](https://YOURUSERNAME.github.io/services/google-ads-conversion-tracking.html): Purchases, leads, calls and form submits recorded correctly in Google Ads.
+- [GA4 tracking setup](https://YOURUSERNAME.github.io/services/ga4-tracking.html): GA4 events, key events and ecommerce reporting that match your real numbers.
+- [Service website tracking](https://YOURUSERNAME.github.io/services/service-website-tracking.html): Track leads, calls, forms and bookings for service businesses.
+- [Google Tag Manager setup](https://YOURUSERNAME.github.io/services/google-tag-manager.html): A clean container with a proper dataLayer and tags that fire only when they should.
+- [Case studies](https://YOURUSERNAME.github.io/case-studies.html)
+- [Reviews](https://YOURUSERNAME.github.io/reviews.html)
+- [About](https://YOURUSERNAME.github.io/about.html)
+- [Contact](https://YOURUSERNAME.github.io/contact.html)
+
+## Profiles
+- [Upwork](https://www.upwork.com/freelancers/YOUR_UPWORK)
+- [Fiverr](https://www.fiverr.com/YOUR_FIVERR)
+- [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN)

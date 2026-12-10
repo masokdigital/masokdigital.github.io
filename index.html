@@ -1,273 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PBNPKQFB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
- 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Masok | Meta Ads, Pixel &amp; CAPI Tracking for eCommerce</title>
-<meta name="description" content="Freelance Meta Ads manager and conversion tracking specialist for eCommerce brands in the USA. Meta Pixel, Conversions API, GTM and GA4.">
-<meta property="og:title" content="Masok | Meta Ads &amp; Tracking Specialist">
-<meta property="og:image" content="masok.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#06142E;--bg2:#0A1D40;--card:#0E2550;--line:#1E3A70;--ink:#EAF1FF;--muted:#9FB4D8;--blue:#2F7BFF;--gold:#F6B93B;--mint:#3FD9A8;
---head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
-a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0}
-.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg2);padding:6px 14px;border-radius:999px;font-size:15px;color:var(--muted)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--mint)}
-/* header */
-header{position:sticky;top:0;z-index:10;background:rgba(6,20,46,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:22px;text-decoration:none}
-.logo{width:34px;height:34px;border-radius:9px;background:var(--blue);display:grid;place-items:center;font-size:18px}
-nav{display:flex;gap:4px;align-items:center}
-nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:600;font-size:16px}
-nav a:hover{color:var(--ink);background:var(--bg2)}
-.hire{background:var(--gold);color:#1a1200;padding:9px 16px;border-radius:8px;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}
-.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);font-size:20px;padding:6px 12px;border-radius:8px;cursor:pointer}
-/* hero */
-.hero{padding:64px 0 56px;background:radial-gradient(900px 400px at 85% 0,rgba(47,123,255,.25),transparent 70%)}
-.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
-h1{font-size:clamp(38px,5.4vw,64px);letter-spacing:-.02em;margin:18px 0}
-h1 mark{background:none;color:var(--gold)}
-.lead{color:var(--muted);font-size:20px;max-width:30em;margin:0 0 28px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;background:var(--blue);color:#fff;padding:14px 24px;border-radius:10px;font-weight:700;text-decoration:none}
-.btn:hover{filter:brightness(1.15)}
-.btn.ghost{background:transparent;border:2px solid var(--line)}
-.btn.ghost:hover{border-color:var(--blue)}
-.stats{display:flex;gap:36px;margin-top:36px;flex-wrap:wrap}
-.stats b{display:block;font-family:var(--head);font-size:32px;color:var(--gold)}
-.stats span{color:var(--muted);font-size:15.5px}
-.banner{border-radius:16px;border:1px solid var(--line);overflow:hidden;box-shadow:0 20px 60px rgba(47,123,255,.25)}
-.banner img{display:block;width:100%;height:auto}
-/* sections */
-section{padding:64px 0}
-.band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.eyebrow{color:var(--gold);font-weight:600;font-size:16px;margin-bottom:6px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px;flex-wrap:wrap}
-h2{font-size:clamp(28px,3.6vw,40px)}
-.more{color:var(--blue);font-weight:600;text-decoration:none}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.tile{display:block;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;text-decoration:none}
-.tile:hover{border-color:var(--blue)}
-.ic{width:42px;height:42px;border-radius:11px;background:var(--bg);display:grid;place-items:center;font-size:21px;margin-bottom:14px}
-.tile h3,.tile h4{font-size:20px;margin-bottom:4px}
-.tile p{margin:0;color:var(--muted);font-size:16px}
-.svc ul{margin:10px 0 0;padding:0;list-style:none;color:var(--muted);font-size:16.5px}
-.svc li{padding:3px 0 3px 18px;position:relative}
-.svc li:before{content:"✓";position:absolute;left:0;color:var(--mint);font-size:14px}
-.case .shot{aspect-ratio:16/9;border-radius:10px;background:var(--bg);border:1px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:15px;margin-bottom:14px}
-.case img{width:100%;border-radius:10px}
-.tag{display:inline-block;font-size:14px;color:var(--mint);border:1px solid var(--line);padding:2px 10px;border-radius:999px;margin-bottom:8px}
-.case p{margin:0 0 6px;color:var(--muted);font-size:16.5px}
-.res{color:var(--gold)!important;font-weight:600}
-.hire3 .tile h3{display:flex;justify-content:space-between;align-items:center}
-.go{display:inline-block;margin-top:14px;background:var(--blue);padding:9px 18px;border-radius:8px;font-weight:700;font-size:16px}
-/* about */
-.about{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
-.about img{width:300px;height:300px;border-radius:50%;object-fit:cover;border:4px solid var(--blue);box-shadow:0 0 50px rgba(47,123,255,.4)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
-.chips span{background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-weight:600;font-size:16px}
-.social{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.social a{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:14px;background:var(--card)}
-.social a:hover{border-color:var(--gold)}
-blockquote{margin:0;padding:22px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mint);border-radius:12px}
-blockquote p{margin:0 0 10px}blockquote cite{color:var(--muted);font-style:normal;font-size:15.5px}
-.loop{text-align:center;background:linear-gradient(135deg,#123079,#0A1D40);border:1px solid var(--line);border-radius:18px;padding:48px 24px}
-.loop p{color:var(--muted);margin:10px auto 24px;max-width:32em}
-/* footer */
-footer{border-top:1px solid var(--line);padding:48px 0 24px;background:var(--bg2)}
-.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
-footer h4{font-size:16px;margin-bottom:10px;color:var(--gold)}
-footer a{display:block;color:var(--muted);text-decoration:none;padding:3px 0;font-size:16px}
-footer a:hover{color:var(--ink)}
-footer p{color:var(--muted);font-size:16px;margin:10px 0 0;max-width:24em}
-.copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
-@media (max-width:960px){
- .hero .wrap,.about{grid-template-columns:1fr}
- .grid4{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}
- .menu{display:block}
- nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 24px}
- nav.open{display:flex}
- .about img{width:200px;height:200px}
-}
-@media (max-width:520px){.grid4{grid-template-columns:1fr}.hire.top{display:none}}
-</style>
-</head>
-<body>
-<header>
- <div class="wrap">
-  <a class="brand" href="#top"><img src="logo.png" alt="Masok logo" style="height:36px;width:auto;border-radius:8px">Masok</a>
-  <nav id="nav" aria-label="Main">
-   <a href="#top">Home</a><a href="#services">Services</a><a href="#work">Case studies</a>
-   <a href="#hire">Hire me</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
-  </nav>
-  <div style="display:flex;gap:10px;align-items:center">
-     <a class="hire top" href="https://www.fiverr.com/masokdigital?public_mode=true" target="_blank" rel="noopener">Fiverr ▶</a>
-  <a class="hire top" href="https://www.upwork.com/freelancers/~014b2212734668bffa" target="_blank" rel="noopener">Upwork ▶</a>
-   <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
-  </div>
- </div>
-</header>
-
-<main id="top">
-<div class="hero">
- <div class="wrap">
-  <div>
-   <span class="pill"><span class="dot"></span>Open for new eCommerce projects</span>
-   <h1>Meta Ads that sell. <mark>Tracking that's right.</mark></h1>
-   <p class="lead">I manage Facebook and Instagram ads for online stores in the USA and fix the Pixel, Conversions API and analytics behind them. Learn what's broken, fix it, scale it.</p>
-   <div class="cta">
-    <a class="btn" href="#contact">Get a free tracking check</a>
-    <a class="btn ghost" href="#work">See case studies</a>
-   </div>
-   <!-- EDIT: replace 500+ and [0.0M] with your real numbers, or delete those two blocks -->
-   <div class="stats">
-    <div><b>5+</b><span>Years in eCommerce ads</span></div>
-    <div><b>500+</b><span>Projects completed</span></div>
-    <div><b>$200K</b><span>Ad spend managed</span></div>
-   </div>
-  </div>
-  <div class="banner"><img src="masok.png" alt="Masok, Meta Ads and conversion tracking specialist, with Facebook Ads, Pixel and CAPI highlights" width="1400" height="842"></div>
- </div>
-</div>
-
-<section class="band">
- <div class="wrap">
-  <div class="head"><div><div class="eyebrow">Explore</div><h2>Everything in one place</h2></div></div>
-  <div class="grid4">
-   <a class="tile" href="#services"><div class="ic">📣</div><h3>Meta Ads</h3><p>Sales, leads and retargeting</p></a>
-   <a class="tile" href="#services"><div class="ic">🎯</div><h3>Pixel &amp; CAPI</h3><p>Tracking that counts every sale once</p></a>
-   <a class="tile" href="#services"><div class="ic">📊</div><h3>GTM &amp; GA4</h3><p>Server-side and ecommerce tracking</p></a>
-   <a class="tile" href="#services"><div class="ic">🔍</div><h3>Google Ads</h3><p>Search, Display and YouTube</p></a>
-   <a class="tile" href="#work"><div class="ic">🏆</div><h3>Case studies</h3><p>Real store results</p></a>
-   <a class="tile" href="#hire"><div class="ic">🤝</div><h3>Hire me</h3><p>Upwork, Fiverr or direct</p></a>
-   <a class="tile" href="#reviews"><div class="ic">⭐</div><h3>Reviews</h3><p>What clients say</p></a>
-   <a class="tile" href="#about"><div class="ic">👋</div><h3>About me</h3><p>Who you'll work with</p></a>
-  </div>
- </div>
-</section>
-
-<section id="services">
- <div class="wrap">
-  <div class="head"><div><div class="eyebrow">Services</div><h2>What I can do for your store</h2></div></div>
-  <div class="grid3 svc">
-   <div class="tile"><div class="ic">📣</div><h3>Meta Ads</h3><ul>
-    <li>Campaign setup: sales, leads, traffic</li><li>Audience research and targeting</li><li>Retargeting and remarketing</li>
-    <li>Optimization and scaling</li><li>Static ad creative</li><li>Shopify, Shop and catalog setup</li></ul></div>
-   <div class="tile"><div class="ic">🎯</div><h3>Pixel &amp; Conversions API</h3><ul>
-    <li>Pixel and CAPI setup</li><li>Event deduplication with event ID</li><li>Event Match Quality improvement</li>
-    <li>Purchase tracking fixes</li><li>iOS 14+ tracking solutions</li></ul></div>
-   <div class="tile"><div class="ic">📊</div><h3>GTM, GA4 &amp; server-side</h3><ul>
-    <li>Google Tag Manager</li><li>GA4 ecommerce tracking</li><li>Stape server-side GTM</li>
-    <li>Google Ads conversion tracking</li><li>UTM tracking</li></ul></div>
-   <div class="tile"><div class="ic">🔍</div><h3>Google Ads</h3><ul>
-    <li>Search, Display and YouTube ads</li><li>Keyword research</li><li>Conversion tracking</li><li>Remarketing</li></ul></div>
-   <div class="tile"><div class="ic">🧩</div><h3>Other tracking</h3><ul>
-    <li>TikTok Pixel and Events API</li><li>GoHighLevel and CRM tracking</li><li>Booking and lead tracking</li></ul></div>
-   <div class="tile"><div class="ic">🛒</div><h3>Platforms</h3><ul>
-    <li>Shopify, WooCommerce, Magento</li><li>Wix, Webflow, ClickFunnels</li><li>Stape and Google Cloud</li></ul></div>
-  </div>
- </div>
-</section>
-
-<section id="work" class="band">
- <div class="wrap">
-  <div class="head"><div><div class="eyebrow">Case studies</div><h2>Latest results</h2></div></div>
-  <div class="grid3">
-   <!-- COPY this block per case study. Replace the "shot" div with <img src="images/case1.jpg" alt="..."> -->
-      <article class="tile case"><img src="Screenshot_166.png" alt="Meta Ads result for a food product brand in the Netherlands" style="margin-bottom:14px"><span class="tag">Food Product, Netherlands</span>
-    <h3>Food Brand Ads Result</h3><p><b>Problem:</b> Ad campaigns were not delivering strong return on ad spend.</p><p><b>What I did:</b> Optimized the campaigns, creatives and audiences to improve performance.</p><p class="res">Result: ROAS 5.45.</p></article>
-   <article class="tile case"><img src="Screenshot_167.png" alt="Meta Ads result for a clothing brand in the US, UK and EU" style="margin-bottom:14px"><span class="tag">Clothing Brand, US, UK &amp; EU</span>
-    <h3>Clothing Brand Growth</h3><p><b>Problem:</b> The brand needed better ad management to scale across multiple markets.</p><p><b>What I did:</b> Set up and managed the ad account, then optimized campaigns across the US, UK and EU.</p><p class="res">Result: ROAS 4.90 with consistent business growth.</p></article>
-   <article class="tile case"><img src="Screenshot_106.png" alt="Meta Pixel and Conversions API setup with event quality score" style="margin-bottom:14px"><span class="tag">Pixel &amp; CAPI</span>
-    <h3>Pixel, CAPI &amp; Event Setup</h3><p><b>Problem:</b> Events were not tracked accurately, so ad optimization had weak data.</p><p><b>What I did:</b> Set up Meta Pixel, Conversions API, events and event parameters.</p><p class="res">Result: Event Quality Score 9/10.</p></article>
- </div>
-</section>
-
-<section id="hire">
- <div class="wrap">
-  <div class="head"><div><div class="eyebrow">Hire me</div><h2>Three ways to work together</h2></div></div>
-  <div class="grid3 hire3">
-   <div class="tile"><div class="ic">💼</div><h3>On Upwork</h3><p>Contracts with Upwork's payment protection.</p><a class="go" href="https://www.upwork.com/freelancers/~014b2212734668bffa" target="_blank" rel="noopener">View profile</a></div>
-   <div class="tile"><div class="ic">🛍️</div><h3>On Fiverr</h3><p>Fixed-price gigs for setup and tracking fixes.</p><a class="go" href="https://www.fiverr.com/masokdigital?public_mode=true" target="_blank" rel="noopener">View gigs</a></div>
-   <div class="tile"><div class="ic">✉️</div><h3>Directly</h3><p>Ongoing ad management for your brand. Send me your store link.</p><a class="go" href="mailto:masokdigital482@gmail.com">Email me</a></div>
-  </div>
- </div>
-</section>
-
-<section id="about" class="band">
- <div class="wrap about">
-  <img src="masok.png" alt="Portrait of Masok" width="300" height="300">
-  <div>
-   <div class="eyebrow">About</div>
-   <h2>Hello, I'm Masok 👋</h2>
-      <p style="color:var(--muted);max-width:36em">I'm a freelance digital marketer with 5+ years of experience helping businesses grow through strategic Meta Ads and Google Ads campaigns.</p>
-   <p style="color:var(--muted);max-width:36em">I specialize in Facebook &amp; Instagram Ads, Google Ads, Meta Pixel, Conversions API (CAPI), GTM, and GA4. My goal is to help businesses generate quality leads, increase sales, and track every conversion accurately.</p>
-   <p style="color:var(--muted);max-width:36em">I focus on data-driven strategies, continuous optimization, and measurable results to help businesses scale with confidence.</p>
-   <div class="chips"><span>Meta Ads</span><span>Meta Pixel</span><span>Conversions API</span><span>GTM</span><span>GA4</span><span>eCommerce</span></div>
-   <div class="cta"><a class="btn" href="#contact">Work with me</a><a class="btn ghost" href="#work">See my work</a></div>
-   <!-- REPLACE every # with your real profile link -->
-      <div class="social"><a href="https://www.upwork.com/freelancers/~014b2212734668bffa" target="_blank" rel="noopener" aria-label="Upwork">Up</a><a href="https://www.fiverr.com/masokdigital?public_mode=true" target="_blank" rel="noopener" aria-label="Fiverr">Fi</a><a href="https://www.facebook.com/syedmasok.syedmasok" target="_blank" rel="noopener" aria-label="Facebook">FB</a><a href="mailto:masokdigital482@gmail.com" aria-label="Email">@</a></div>
-  </div>
- </div>
-</section>
-
-<section id="reviews">
- <div class="wrap">
-  <div class="head"><div><div class="eyebrow">Reviews</div><h2>What clients say</h2></div></div>
-  <div class="grid3">
-      <blockquote><p>⭐⭐⭐⭐⭐<br>Masokdigital again delivered some excellent work for me on my other business. His comms are excellent and he works extremely hard from initial idea to delivery of the ads and then constantly refreshes them. Excellent work, thank you</p><cite>remotestarts, UK, Fiverr client</cite></blockquote>
-   <blockquote><p>⭐⭐⭐⭐⭐<br>Amazing experience working with you! Very professional, fast delivery, and the quality exceeded my expectations. Communication was smooth and everything was done exactly as requested. Highly recommended and I would definitely work with you again. Thank you!</p><cite>talaahmad2019, Jordan, Fiverr client</cite></blockquote>
-   <blockquote><p>⭐⭐⭐⭐⭐<br>Masok helped me improve my Pixel and CAPI setup and the results are definitely better now. I had a lot of questions and he took the time to answer them and check things again when needed. Happy with the final result, thanks Masok!</p><cite>Danny, USA, Fiverr client</cite></blockquote>
-  </div>
- </div>
-</section>
-
-<section id="contact" style="padding-top:0">
- <div class="wrap">
-  <div class="loop">
-   <div class="eyebrow">Free tracking check</div>
-   <h2>Not sure your tracking is right?</h2>
-   <p>Send me your store link. I'll tell you what's broken and what it may be costing you.</p>
-      <div class="cta" style="justify-content:center"><a class="btn" href="mailto:masokdigital482@gmail.com">Email me</a>
-   <a class="btn ghost" href="https://www.fiverr.com/masokdigital?public_mode=true" target="_blank" rel="noopener">Message on Fiverr</a>
-   <a class="btn ghost" href="https://www.upwork.com/freelancers/~014b2212734668bffa" target="_blank" rel="noopener">Message on Upwork</a></div>
-  </div>
- </div>
-</section>
-</main>
-
-<footer>
- <div class="wrap">
-  <div class="fcols">
-   <div><a class="brand" href="#top"><img src="logo.png" alt="Masok logo" style="height:36px;width:auto;border-radius:8px">Masok</a><p>Meta Ads, Pixel, CAPI and conversion tracking for eCommerce brands in the USA.</p></div>
-   <div><h4>Explore</h4><a href="#services">Services</a><a href="#work">Case studies</a><a href="#reviews">Reviews</a></div>
-   <div><h4>Work with me</h4><a href="#hire">Upwork</a><a href="#hire">Fiverr</a><a href="#contact">Direct</a></div>
-   <div><h4>Company</h4><a href="#about">About</a><a href="#contact">Contact</a></div>
-  </div>
-  <div class="copy">© <span id="yr">2026</span> Masok. All rights reserved.</div>
- </div>
-</footer>
-<script>
-document.getElementById('yr').textContent=new Date().getFullYear();
-var m=document.getElementById('menu'),n=document.getElementById('nav');
-m.addEventListener('click',function(){var o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});
-n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded','false')}});
-</script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><title>Meta Ads, Google Ads &amp; Conversion Tracking | Masok</title>
+<meta name="description" content="Freelance Meta Ads and Google Ads manager. Meta Pixel, Conversions API, event match quality, Google Ads conversions and GA4 tracking for eCommerce and service businesses."><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://YOURUSERNAME.github.io/">
+<meta property="og:type" content="website"><meta property="og:title" content="Meta Ads, Google Ads &amp; Conversion Tracking | Masok"><meta property="og:description" content="Freelance Meta Ads and Google Ads manager. Meta Pixel, Conversions API, event match quality, Google Ads conversions and GA4 tracking for eCommerce and service businesses."><meta property="og:url" content="https://YOURUSERNAME.github.io/"><meta property="og:image" content="https://YOURUSERNAME.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://YOURUSERNAME.github.io/#business", "name": "Masok – Meta Ads & Conversion Tracking", "url": "https://YOURUSERNAME.github.io/", "email": "your@email.com", "description": "Freelance Meta Ads manager and conversion tracking specialist for USA eCommerce brands.", "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["Meta Ads", "Meta Pixel", "Meta Conversions API", "Google Tag Manager", "Google Analytics 4", "eCommerce tracking"], "sameAs": ["https://www.upwork.com/freelancers/YOUR_UPWORK", "https://www.fiverr.com/YOUR_FIVERR", "https://www.linkedin.com/in/YOUR_LINKEDIN"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Masok do?", "acceptedAnswer": {"@type": "Answer", "text": "Masok is a freelance digital marketer who runs Meta Ads and Google Ads and sets up conversion tracking: Meta Pixel, Conversions API, event parameters, Google Ads conversions, GA4 and Google Tag Manager. Clients are eCommerce brands and service businesses, mostly in the USA."}}, {"@type": "Question", "name": "What is Event Match Quality and what score can you reach?", "acceptedAnswer": {"@type": "Answer", "text": "Event Match Quality (EMQ) is Meta's 0 to 10 score for how well your events can be matched to real people. I send the right customer data (hashed email, phone, name, fbp, fbc, IP and user agent) through the Pixel and Conversions API, and aim for 9/10 or higher where your site collects that data."}}, {"@type": "Question", "name": "What is the Meta Conversions API and do I need it?", "acceptedAnswer": {"@type": "Answer", "text": "The Conversions API (CAPI) sends events from your server to Meta alongside the browser Pixel. It recovers events lost to browser privacy limits and ad blockers. If you spend on Meta Ads, it is usually worth setting up, with deduplication so events are not counted twice."}}, {"@type": "Question", "name": "Do you only work with eCommerce stores?", "acceptedAnswer": {"@type": "Answer", "text": "No. I track and advertise for eCommerce stores (Shopify, WooCommerce) and for service websites that need leads, calls, form submissions and bookings."}}, {"@type": "Question", "name": "Can you manage ads and fix tracking together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tracking and ad management are the same job: campaigns only improve when the conversions they optimise for are correct."}}]}]}</script></head><body>
+<header><div class="wrap"><nav aria-label="Main"><a class="logo" href="/">Masok<i>.</i></a><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/services.html">Services</a></li><li><a href="/case-studies.html">Case studies</a></li><li><a href="/reviews.html">Reviews</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></nav></div></header>
+<main><section class="dark hero"><div class="wrap grid"><div>
+<h1>Meta Ads and Google Ads that scale, because the tracking is right.</h1>
+<p class="muted">I set up, optimise and manage Meta and Google ad campaigns, and fix Pixel, Conversions API, events, GA4 and conversion tracking for eCommerce brands and service businesses.</p>
+<div class="cta"><a class="btn" href="/contact.html">Get a tracking audit</a><a class="btn ghost" href="/case-studies.html">See case studies</a></div>
+<div class="proof"><div><b>5+ years</b>Ads and tracking</div><div><b>Aim 9/10</b>Event Match Quality</div><div><b>USA</b>eCommerce and services</div></div></div>
+<div class="stream" aria-label="Example of events reaching Meta"><h3><span>Events received by Meta</span><span>Pixel + CAPI</span></h3>
+<div class="ev"><span class="dot"></span><span class="n">ViewContent</span><span class="t"><em>Deduplicated</em></span></div>
+<div class="ev"><span class="dot"></span><span class="n">AddToCart</span><span class="t"><em>Deduplicated</em></span></div>
+<div class="ev"><span class="dot"></span><span class="n">InitiateCheckout</span><span class="t"><em>Deduplicated</em></span></div>
+<div class="ev"><span class="dot"></span><span class="n">Purchase</span><span class="t"><em>Value $128.00 · Matched</em></span></div></div></div></section>
+<section><div class="wrap"><h2>Ads and tracking in one place</h2><p class="lead muted">The person running your campaigns also makes sure the numbers can be trusted.</p>
+<div class="cards"><div class="card"><h3>Meta Ads campaign setup and management</h3><p>Campaign setup, optimization and ongoing management for Facebook and Instagram ads.</p><a class="more" href="/services/meta-ads-management.html">Learn more</a></div><div class="card"><h3>Meta Pixel and event setup</h3><p>Standard and custom events with correct event parameters, tested in Events Manager.</p><a class="more" href="/services/meta-pixel-events.html">Learn more</a></div><div class="card"><h3>Meta Conversions API (CAPI) setup</h3><p>Server-side events with deduplication, sent alongside your Pixel.</p><a class="more" href="/services/meta-conversions-api.html">Learn more</a></div><div class="card"><h3>Event Match Quality improvement (aim: 9/10)</h3><p>Raise your Event Match Quality score by sending the right customer data.</p><a class="more" href="/services/event-match-quality.html">Learn more</a></div><div class="card"><h3>Google Ads management</h3><p>Search, Shopping and Performance Max campaigns built on correct conversion data.</p><a class="more" href="/services/google-ads-management.html">Learn more</a></div><div class="card"><h3>Google Ads conversion tracking</h3><p>Purchases, leads, calls and form submits recorded correctly in Google Ads.</p><a class="more" href="/services/google-ads-conversion-tracking.html">Learn more</a></div><div class="card"><h3>GA4 tracking setup</h3><p>GA4 events, key events and ecommerce reporting that match your real numbers.</p><a class="more" href="/services/ga4-tracking.html">Learn more</a></div><div class="card"><h3>Service website tracking</h3><p>Track leads, calls, forms and bookings for service businesses.</p><a class="more" href="/services/service-website-tracking.html">Learn more</a></div><div class="card"><h3>Google Tag Manager setup</h3><p>A clean container with a proper dataLayer and tags that fire only when they should.</p><a class="more" href="/services/google-tag-manager.html">Learn more</a></div></div></div></section>
+<section class="dark"><div class="wrap"><h2>How we work together</h2><p class="lead muted">Five steps, no surprises.</p><div class="steps">
+<div class="step"><h3>Audit</h3><p>I review your current ads and tracking.</p></div><div class="step"><h3>Plan</h3><p>We agree what to track and what to test.</p></div>
+<div class="step"><h3>Implement</h3><p>I set up tracking and launch or fix campaigns.</p></div><div class="step"><h3>Test</h3><p>Every event is checked before we trust it.</p></div>
+<div class="step"><h3>Optimise</h3><p>Weekly improvements and clear reports.</p></div></div></div></section>
+<section class="faq"><div class="wrap"><h2>Common questions</h2><details><summary>What does Masok do?</summary><p>Masok is a freelance digital marketer who runs Meta Ads and Google Ads and sets up conversion tracking: Meta Pixel, Conversions API, event parameters, Google Ads conversions, GA4 and Google Tag Manager. Clients are eCommerce brands and service businesses, mostly in the USA.</p></details><details><summary>What is Event Match Quality and what score can you reach?</summary><p>Event Match Quality (EMQ) is Meta&#x27;s 0 to 10 score for how well your events can be matched to real people. I send the right customer data (hashed email, phone, name, fbp, fbc, IP and user agent) through the Pixel and Conversions API, and aim for 9/10 or higher where your site collects that data.</p></details><details><summary>What is the Meta Conversions API and do I need it?</summary><p>The Conversions API (CAPI) sends events from your server to Meta alongside the browser Pixel. It recovers events lost to browser privacy limits and ad blockers. If you spend on Meta Ads, it is usually worth setting up, with deduplication so events are not counted twice.</p></details><details><summary>Do you only work with eCommerce stores?</summary><p>No. I track and advertise for eCommerce stores (Shopify, WooCommerce) and for service websites that need leads, calls, form submissions and bookings.</p></details><details><summary>Can you manage ads and fix tracking together?</summary><p>Yes. Tracking and ad management are the same job: campaigns only improve when the conversions they optimise for are correct.</p></details><details><summary>How do I get started?</summary><p>Send your website link and what you want to measure through the contact page. I reply with the first things I would check.</p></details></div></section><section class="band"><div class="wrap"><h2>Get your tracking and ads checked</h2><a class="btn" href="/contact.html">Contact me</a></div></section></main>
+<footer><div class="wrap"><span>© <span id="yr"></span> Masok. Meta Ads &amp; conversion tracking for eCommerce.</span>
+<span><a href="https://www.upwork.com/freelancers/YOUR_UPWORK">Upwork</a><a href="https://www.fiverr.com/YOUR_FIVERR">Fiverr</a><a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a><a href="mailto:your@email.com">Email</a></span></div></footer>
+<a class="wa" href="https://wa.me/8801XXXXXXXXX">WhatsApp</a><script>document.getElementById("yr").textContent=new Date().getFullYear()</script><script src="/script.js" defer></script></body></html>
