@@ -1,5 +1,5 @@
 import json, html, os
-URL="https://YOURUSERNAME.github.io"
+URL="https://masokdigital.github.io"
 NAME="Masok"
 EMAIL="your@email.com"; WA="8801XXXXXXXXX"; FORM="https://formspree.io/f/YOUR_FORM_ID"
 UP="https://www.upwork.com/freelancers/YOUR_UPWORK"; FV="https://www.fiverr.com/YOUR_FIVERR"; LI="https://www.linkedin.com/in/YOUR_LINKEDIN"
